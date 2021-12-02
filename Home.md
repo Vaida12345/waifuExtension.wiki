@@ -9,3 +9,5 @@ If the app is extremely slow, please reboot your Machine. (Especially after proc
 ## How is it done?
 It is processed by Machine Learning. The models were from [waifu2x-caffe](https://github.com/lltcggie/waifu2x-caffe), please refer to them.
 
+## Why it can not read my video?
+Please transcode the video into HEVC (H.265) or H.264. [Compressor](https://apps.apple.com/us/app/compressor/id424390742?mt=12) is most recommended.
